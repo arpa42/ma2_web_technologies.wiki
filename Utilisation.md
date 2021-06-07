@@ -44,20 +44,20 @@ Si une incompatibilité entre le produit chimique devant être créé et un prod
 
 ## Ranger/Prendre un produit
 
-**_NOTE_** Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
+> **_NOTE:_** Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
 
 Chaque produit affiché sur la page des produits dispose d'un bouton permettant de le ranger (s'il est utilisé) ou de le prendre (s'il est libre).
 Pour prendre/ranger un produit il suffit simplement d'appuyer sur celui-ci.
 
 ## Supprimer un/des produit(s)
 
-**_NOTE_** Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
+> **_NOTE:_** Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
 
 Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox correspondant. Si le boutton supprimer est activer, les produits sélectionnés seront alors tous supprimés de la table. 
 
 ## Déplacer un/des produits
 
-**_NOTE_** Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
+> **_NOTE:_** Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
 
 Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox correspondant.%%%TO DO
 
