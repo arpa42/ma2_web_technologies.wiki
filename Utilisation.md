@@ -30,6 +30,7 @@ Chaque filtre dispose de 4 outils permettant d'affiner sa recherche dans celui-c
 ## Ajouter un produit
 ---
 **NOTE**
+
 Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
 ---
 
@@ -49,6 +50,7 @@ Si une incompatibilité entre le produit chimique devant être créé et un prod
 
 ---
 **NOTE**
+
 Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
 ---
 
@@ -59,6 +61,7 @@ Pour prendre/ranger un produit il suffit simplement d'appuyer sur celui-ci.
 
 ---
 **NOTE**
+
 Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
 ---
 
@@ -68,6 +71,7 @@ Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox
 
 ---
 **NOTE**
+
 Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
 ---
 
@@ -95,7 +99,7 @@ Sur la page de sélection d'un profil (voir Figure ci-dessous), l'ensemble des u
 
 ## Connexion administrateur
 
-Sur la page de connexion administrateur (voir Figure ci-dessous), si le matricule et le mot de passe d'un compte ayant les droit d'administrateur sont rentrés, la page [d'aministration des utilisateur](#admin) sera affichée. 
+Sur la page de connexion administrateur (voir Figure ci-dessous), si le matricule et le mot de passe d'un compte ayant les droit d'administrateur sont rentrés, la page [d'aministration des utilisateurs](#admin) sera affichée. 
 Il est aussi possible de se connecter avec les droits de super administrateur afin d'avoir plus de droit au niveau des modifications.
 Les paramètres pour la connexion à ce compte sont définis à la création de la base de donnée:
 ---
@@ -104,15 +108,34 @@ Les paramètres pour la connexion à ce compte sont définis à la création de 
 ``mot de passe":UmonsLIMS 
 ---
 
-Cependant Ceux-ci peuvent être modifiés par la suite depuis la page [d'aministration des utilisateur](#admin).
+Cependant Ceux-ci peuvent être modifiés par la suite depuis la page [d'aministration des utilisateurs](#admin).
 
 
-# <a id="admin" />Administration
+# <a id="admin" />Administration des utilisateurs
 
-
+La page d'aministration des utilisateur visible à la Figure ci-dessous, répertorie tout les utilisateurs enregistré dans la base de données.
 
 ## Ajout d'un utilisateur
 
+Il est possible de d'ajouter un utlisateur en appuyant sur le bouton ajouter. Le formulaire (ci-dessous) permettant de rajouter un utilisateur apparaitera.
+Celui-ci se compose des champs suivant:
+1. Le nom de à l'utilisateur
+2. Le prénom de l'utilisateur
+3. Le matricule de l'utilisateur
+4. Le mot de passe de l'utilisateur. Celui-ci pourra être utilisé par l'utilisateur pour se connecter à la page [d'aministration des utilisateurs](#admin) s'il a le rôle d'administrateur. Le mot de passe peut être modifié par la suite.
+ 
+
 ## Modification d'un utilisateur
 
+Les informations d'un utilisateur peuvent être modifé à l'aide du bouton correspodant dans la page [d'aministration des utilisateurs](#admin). Un fois le bouton cliqué, un formulaire apparaîtt, celui-ci se compose des champs suivant:
+1. Le nom de à l'utilisateur
+2. Le prénom de l'utilisateur
+3. Le matricule de l'utilisateur
+4. Le mot de passe de l'utilisateur. Si ce champ n'est pas rempli le mot de passe ne sera pas modifié.
+5. Le rôle de l'utilisateur. Celui-ci ne peut être modifié que par le ``Super administrateur".
+
+Les compte ``administrateur" ne peuvent être modfiés que par le ``Super administrateur".
+
 ## Suppression d'un utilisateur
+
+Après la selection du/des utilisateurs à supprimer dans la table grâce au checkbox, les utilisateurs sélectionné peuvent être supprimé en cliquant sur le boutton de suppression.
