@@ -89,7 +89,7 @@ Une fois que la ligne
 ```
 nginx_1  | [INFO  wait] docker-compose-wait - Everything's fine, the application can now start!
 ```
-Apparait, vous pouvez vous connecter à l'adresse `localhost:82` dans votre navigateur préféré ! :smiley: 
+apparait, vous pouvez vous connecter à l'adresse `localhost:82` dans votre navigateur préféré ! :smiley: 
 
 #### Windows
 
