@@ -1,7 +1,7 @@
 # ULims
 
 ULims est un gestionnaire de réserve de produits chimiques réalisé pour le cours de web technologies.
-
+[Installation](Installation)
 ## Installation
 ### Docker
 L'installation avec Docker est vivement conseillée. Cette section explique l'installation des composants nécessaire, ainsi que l'exécution du projet pour Windows et Ubuntu. Pour plus d'informations sur l'installation des outils Docker, consultez le manuel d'installation de [docker](https://docs.docker.com/engine/install/) et de [docker-compose](https://docs.docker.com/compose/install/#install-compose).
