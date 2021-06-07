@@ -1,5 +1,5 @@
 ### Docker
-L'installation avec Docker est vivement conseillée. Cette section explique l'installation des composants nécessaire, ainsi que l'exécution du projet pour Windows et Ubuntu. Pour plus d'informations sur l'installation des outils Docker, consultez le manuel d'installation de [docker](https://docs.docker.com/engine/install/) et de [docker-compose](https://docs.docker.com/compose/install/#install-compose).
+L'installation avec Docker est vivement conseillée. Cette section explique l'installation des composants nécessaire, ainsi que l'exécution du projet pour Windows et Ubuntu. Pour plus d'informations sur l'installation des outils Docker, consultez le manuel d'installation de [Docker](https://docs.docker.com/engine/install/) et de [Docker Compose](https://docs.docker.com/compose/install/#install-compose).
 
 #### Ubuntu
 ##### 1. Installation de Docker
@@ -55,7 +55,7 @@ Ajout de votre utilisateur à ce groupe
 sudo usermod -aG docker $USER
 ```
 
-##### 2. Installation de docker-compose
+##### 2. Installation de Docker Compose
 - Téléchargement de la version stable de Docker Compose
 ```
 sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
@@ -84,10 +84,31 @@ Une fois que la ligne
 ```
 nginx_1  | [INFO  wait] docker-compose-wait - Everything's fine, the application can now start!
 ```
-apparait, vous pouvez vous connecter à l'adresse `localhost:82` dans votre navigateur préféré ! :smiley: 
+apparait, vous pouvez vous connecter à l'adresse `localhost:82` dans votre navigateur préféré ! :smiley:
+
+Pour arrêter les serveur: ctrl+c
+
+##### Commandes utiles
+- Démarrer les services en mode détaché. C'est à dire que les logs n'apparaissent pas dans le terminal et vous pouvez le fermer une fois les services démarrés.
+```
+docker-compose -d up
+```
+- Stopper les services
+```
+docker-compose stop
+```
+
+- Redémarrer les services
+```
+docker-compose restart
+```
 
 #### Windows
 
 
 ### Installation manuelle
-Le projet à été réalisé avec Symfony. Vous pouvez installer Symfony, PHP et un serveur web mais l'utilisation du docker-compose est conseillée. #todo versions
+Vous pouvez installer Symfony, PHP et un serveur web mais l'utilisation de Docker est conseillée.
+
+Le projet à été réalisé avec:
+- Symfony version 5.2.9
+- PHP version 8.0.7
