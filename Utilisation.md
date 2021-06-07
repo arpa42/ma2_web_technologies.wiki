@@ -1,4 +1,4 @@
-# Page des produits (Page Accueil)
+# <a id="product" />Page des produits (Page Accueil)
 
 Une fois que le domaine où se trouve l'application est accédé, la page visible à la Figure ci-dessous apparaît. Cette page contient une table reprenant tous les produits disponibles ou en cours d'utilisation et peut être consultée sans devoir s'identifier (l'identification est expliquée dans la section [Identification](#Identification)). 
 
@@ -28,6 +28,10 @@ Chaque filtre dispose de 4 outils permettant d'affiner sa recherche dans celui-c
 4. Tri par nombre d'occurences.
 
 ## Ajouter un produit
+---
+**NOTE**
+Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
+---
 
 Pour ajouter un produit il est nécessaire d'appuyer sur le bouton "Ajouter" qui affiche alors un formulaire à remplir comme on peut le voir dans la figure ci-dessous.
 Celui-ci demande:
@@ -43,14 +47,29 @@ Si une incompatibilité entre le produit chimique devant être créé et un prod
 
 ## Ranger/Prendre un produit
 
+---
+**NOTE**
+Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
+---
+
 Chaque produit affiché sur la page des produits dispose d'un bouton permettant de le ranger (s'il est utilisé) ou de le prendre (s'il est libre).
 Pour prendre/ranger un produit il suffit simplement d'appuyer sur celui-ci.
 
 ## Supprimer un/des produit(s)
 
+---
+**NOTE**
+Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
+---
+
 Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox correspondant. Si le boutton supprimer est activer, les produits sélectionnés seront alors tous supprimés de la table. 
 
 ## Déplacer un/des produits
+
+---
+**NOTE**
+Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
+---
 
 Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox correspondant.%%%TO DO
 
@@ -61,7 +80,7 @@ Un historique des actions réalisées sur les produits est disponible sur la pag
 2. D'ordonnancer selon une colonne en appuyant sur le nom des colonnes. Il est possble de sélectionner plusieurs colonnes pour un ordonnancement en appuyant sur la touche SHIFT tout en sélectionnant les nom des colonnes.
 3. De faire une recherche dans l'historique selon le filtre sélectionné.
 
-L'historique reprend chaque action réalisée avec le produit affecté avec son identifiant, l'utilisateur ayant réalisé l'action et la date à l'aquelle celle-ci a été effectuée. L'identifiant du produit consultable dans la table reprenant l'ensemble des produits, correspond à l'identifiant donné à celui-ci par l'application.
+L'historique reprend chaque action réalisée avec le produit affecté avec son identifiant, l'utilisateur ayant réalisé l'action et la date à l'aquelle celle-ci a été effectuée. L'identifiant du produit consultable dans la [table reprenant l'ensemble des produits](#product), correspond à l'identifiant donné à celui-ci par l'application.
 
 
 # <a id="Identification" />Identification
@@ -72,10 +91,28 @@ Il existe deux système d'autentification:
 
 ## Connexion simple
 
-Sur la page de connexion utilisateur, l'ensemble des utilisateurs répertoriés dans la base de donnée apparaît. Il est alors possible de se connecter avec un utilisateur en sélection un de ceux-ci. Une fois connecté l'utilisateur sera redirigé vers la page repreant l'ensemble des produits. Celui-ci pourra se déconnecter en appuyant sur le bouton ``Déconnexion".
+Sur la page de sélection d'un profil (voir Figure ci-dessous), l'ensemble des utilisateurs répertoriés dans la base de donnée apparaît. Il est alors possible de se connecter avec un utilisateur en sélectionnant un de ceux-ci. Une redirection vers la [page reprenant l'ensemble des produits](#product) sera effectué une fois connecté. Pour se déconnecter il faut appuyer sur le bouton ``Déconnexion".
 
 ## Connexion administrateur
 
+Sur la page de connexion administrateur (voir Figure ci-dessous), si le matricule et le mot de passe d'un compte ayant les droit d'administrateur sont rentrés, la page [d'aministration des utilisateur](#admin) sera affichée. 
+Il est aussi possible de se connecter avec les droits de super administrateur afin d'avoir plus de droit au niveau des modifications.
+Les paramètres pour la connexion à ce compte sont définis à la création de la base de donnée:
+---
+``matricule":ULIMS_SUPERUSER 
+
+``mot de passe":UmonsLIMS 
+---
+
+Cependant Ceux-ci peuvent être modifiés par la suite depuis la page [d'aministration des utilisateur](#admin).
 
 
-# Administration
+# <a id="admin" />Administration
+
+
+
+## Ajout d'un utilisateur
+
+## Modification d'un utilisateur
+
+## Suppression d'un utilisateur
