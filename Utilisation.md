@@ -1,4 +1,4 @@
-# Page Accueil (page des produits)
+# Page des produits (Page Accueil)
 
 Une fois que le domaine où se trouve l'application est accédé, la page visible à la Figure ci-dessous apparaît. Cette page contient une table reprenant tous les produits disponibles ou en cours d'utilisation et peut être consultée sans devoir s'identifier (l'identification est expliquée dans la section [Identification](#Identification)). 
 
@@ -44,11 +44,11 @@ Si une incompatibilité entre le produit chimique devant être créé et un prod
 ## Ranger/Prendre un produit
 
 Chaque produit affiché sur la page des produits dispose d'un bouton permettant de le ranger (s'il est utilisé) ou de le prendre (s'il est libre).
-Il est alors possible de ranger/prendre le produit en appuyant sur le bouton correspondant.
+Pour prendre/ranger un produit il suffit simplement d'appuyer sur celui-ci.
 
 ## Supprimer un/des produit(s)
 
-Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox correspondant. Si le boutton supprimer est activer les produits sélectionné seront alors tous supprimer de la table. 
+Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox correspondant. Si le boutton supprimer est activer, les produits sélectionnés seront alors tous supprimés de la table. 
 
 ## Déplacer un/des produits
 
@@ -56,12 +56,26 @@ Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox
 
 # Historique
 
+Un historique des actions réalisées sur les produits est disponible sur la page ``Historique". Celle-ci dispose d'un ensemble d'outil facilitant la rechercher d'infromations dans l'historique. Il est ainsi possible de :
+1. Changer le nombre de produit afficher sur la page.
+2. D'ordonnancer selon une colonne en appuyant sur le nom des colonnes. Il est possble de sélectionner plusieurs colonnes pour un ordonnancement en appuyant sur la touche SHIFT tout en sélectionnant les nom des colonnes.
+3. De faire une recherche dans l'historique selon le filtre sélectionné.
+
+L'historique reprend chaque action réalisée avec le produit affecté avec son identifiant, l'utilisateur ayant réalisé l'action et la date à l'aquelle celle-ci a été effectuée. L'identifiant du produit consultable dans la table reprenant l'ensemble des produits, correspond à l'identifiant donné à celui-ci par l'application.
 
 
 # <a id="Identification" />Identification
 
+Il existe deux système d'autentification:
+* La connexion simple qui permet de s'autentifieren tant qu'utilisateur et de pouvoir exécuter des actions sur les produits (créer/supprimer/déplacer/prendre/ranger un produit).
+* La connexion administrateur qui permet d'accéder à la page de gestion des utilisateurs afin de modifier les informations (et le mot de passe) de ceux-ci ou de crééer de nouveaux utilisateurs.
+
 ## Connexion simple
+
+Sur la page de connexion utilisateur, l'ensemble des utilisateurs répertoriés dans la base de donnée apparaît. Il est alors possible de se connecter avec un utilisateur en sélection un de ceux-ci. Une fois connecté l'utilisateur sera redirigé vers la page repreant l'ensemble des produits. Celui-ci pourra se déconnecter en appuyant sur le bouton ``Déconnexion".
 
 ## Connexion administrateur
 
-ULIMS_SUPERUSER
+
+
+# Administration
