@@ -63,7 +63,7 @@ Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox
 
 # Historique
 
-Un historique des actions réalisées sur les produits est disponible sur la page ``Historique". Celle-ci dispose d'un ensemble d'outil facilitant la rechercher d'infromations dans l'historique. Il est ainsi possible de :
+Un historique des actions réalisées sur les produits est disponible sur la page "Historique". Celle-ci dispose d'un ensemble d'outil facilitant la rechercher d'infromations dans l'historique. Il est ainsi possible de :
 1. Changer le nombre de produit afficher sur la page.
 2. D'ordonnancer selon une colonne en appuyant sur le nom des colonnes. Il est possble de sélectionner plusieurs colonnes pour un ordonnancement en appuyant sur la touche SHIFT tout en sélectionnant les nom des colonnes.
 3. De faire une recherche dans l'historique selon le filtre sélectionné.
@@ -79,7 +79,7 @@ Il existe deux système d'autentification:
 
 ## Connexion simple
 
-Sur la page de sélection d'un profil (voir Figure ci-dessous), l'ensemble des utilisateurs répertoriés dans la base de donnée apparaît. Il est alors possible de se connecter avec un utilisateur en sélectionnant un de ceux-ci. Une redirection vers la [page reprenant l'ensemble des produits](#product) sera effectué une fois connecté. Pour se déconnecter il faut appuyer sur le bouton ``Déconnexion".
+Sur la page de sélection d'un profil (voir Figure ci-dessous), l'ensemble des utilisateurs répertoriés dans la base de donnée apparaît. Il est alors possible de se connecter avec un utilisateur en sélectionnant un de ceux-ci. Une redirection vers la [page reprenant l'ensemble des produits](#product) sera effectué une fois connecté. Pour se déconnecter il faut appuyer sur le bouton "Déconnexion".
 
 ## Connexion administrateur
 
@@ -88,9 +88,9 @@ Il est aussi possible de se connecter avec les droits de super administrateur af
 Les paramètres pour la connexion à ce compte sont définis à la création de la base de donnée:
 
 
->``matricule":ULIMS_SUPERUSER 
+>"matricule":ULIMS_SUPERUSER 
 >
->``mot de passe":UmonsLIMS 
+>"mot de passe":UmonsLIMS 
 
 Cependant Ceux-ci peuvent être modifiés par la suite depuis la page [d'aministration des utilisateurs](#admin).
 
@@ -116,9 +116,9 @@ Les informations d'un utilisateur peuvent être modifé à l'aide du bouton corr
 2. Le prénom de l'utilisateur
 3. Le matricule de l'utilisateur
 4. Le mot de passe de l'utilisateur. Si ce champ n'est pas rempli le mot de passe ne sera pas modifié.
-5. Le rôle de l'utilisateur. Celui-ci ne peut être modifié que par le ``Super administrateur".
+5. Le rôle de l'utilisateur. Celui-ci ne peut être modifié que par le "Super administrateur".
 
-Les compte ``administrateur" ne peuvent être modfiés que par le ``Super administrateur".
+Les compte "administrateur" ne peuvent être modfiés que par le "Super administrateur".
 
 ## Suppression d'un utilisateur
 
