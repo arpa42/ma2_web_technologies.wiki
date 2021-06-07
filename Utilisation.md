@@ -86,11 +86,11 @@ Sur la page de sélection d'un profil (voir Figure ci-dessous), l'ensemble des u
 Sur la page de connexion administrateur (voir Figure ci-dessous), si le matricule et le mot de passe d'un compte ayant les droit d'administrateur sont rentrés, la page [d'aministration des utilisateurs](#admin) sera affichée. 
 Il est aussi possible de se connecter avec les droits de super administrateur afin d'avoir plus de droit au niveau des modifications.
 Les paramètres pour la connexion à ce compte sont définis à la création de la base de donnée:
----
-``matricule":ULIMS_SUPERUSER 
 
-``mot de passe":UmonsLIMS 
----
+
+>``matricule":ULIMS_SUPERUSER 
+>
+>``mot de passe":UmonsLIMS 
 
 Cependant Ceux-ci peuvent être modifiés par la suite depuis la page [d'aministration des utilisateurs](#admin).
 
