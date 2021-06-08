@@ -82,8 +82,8 @@ L'historique reprend chaque action réalisée avec le produit affecté avec son 
 # <a id="Identification" />Identification
 
 Il existe deux système d'autentification:
-* La connexion simple qui permet de s'autentifieren tant qu'utilisateur et de pouvoir exécuter des actions sur les produits (créer/supprimer/déplacer/prendre/ranger un produit).
-* La connexion administrateur qui permet d'accéder à la page de gestion des utilisateurs afin de modifier les informations (et le mot de passe) de ceux-ci ou de crééer de nouveaux utilisateurs.
+* **La connexion simple:** qui permet de s'autentifieren tant qu'utilisateur et de pouvoir exécuter des actions sur les produits (créer/supprimer/déplacer/prendre/ranger un produit).
+* **La connexion administrateur:** qui permet d'accéder à la page de gestion des utilisateurs afin de modifier les informations (et le mot de passe) de ceux-ci ou de crééer de nouveaux utilisateurs.
 
 ## <a id="selectuser" />Connexion simple
 
