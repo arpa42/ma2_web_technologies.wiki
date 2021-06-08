@@ -1,7 +1,7 @@
 ### Docker
 L'installation avec Docker est vivement conseillée. Cette section explique l'installation des composants nécessaires, ainsi que l'exécution du projet pour Windows et Ubuntu. Pour plus d'informations sur l'installation des outils Docker, consultez le manuel d'installation de [Docker](https://docs.docker.com/engine/install/) et de [Docker Compose](https://docs.docker.com/compose/install/#install-compose).
 
-#### Ubuntu
+#### Installation de Docker sous Ubuntu
 ##### 1. Installation de Docker
 - Suppressions des anciennes versions de Docker:
 ```
@@ -70,9 +70,16 @@ sudo chmod +x /usr/local/bin/docker-compose
 sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
 ```
 - Déconnectez-vous
-##### 3. Exécution du projet
+#### Installation de Docker sous Windows:
 
-Il est vivement conseillé, pour des raisons de sécurité, de modifier les valeurs des variables suivantes dans le fichier `umons-lims2/.env`:
+- Téléchargez Docker: https://www.docker.com/get-started
+- Suivez les instructions à l'écran pour l'installation
+
+#### Exécution du projet
+
+- Placez vous dans le répertoire `ma2_web_technologies`
+
+- Il est vivement conseillé, pour des raisons de sécurité, de modifier les valeurs des variables suivantes dans le fichier `umons-lims2/.env`:
 ```
 #name of the database
 DB_NAME=umons_lims
@@ -84,9 +91,9 @@ DB_USER=uumons_lims
 DB_PASSWORD=u_litpas21
 ```
 
-Téléchargements de tous les composants du projet et démarrage des différents services.
+- Téléchargements de tous les composants du projet et démarrage des différents services.
 ```
-cd your_path/ma2_web_technologies/install
+cd /install
 
 docker-compose --env-file ../umons-lims2/.env up
 ```
@@ -114,8 +121,6 @@ docker-compose stop
 ```
 docker-compose restart
 ```
-
-#### Windows
 
 
 ### Installation manuelle
