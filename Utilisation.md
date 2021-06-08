@@ -10,7 +10,7 @@ Depuis la barre de navigation, visible ci-dessus, il est possible d'atteindre le
 
 Une fois que le domaine où se trouve l'application est accédé, la page visible à la Figure ci-dessous apparaît. Cette page contient une table reprenant tous les produits disponibles ou en cours d'utilisation et peut être consultée sans devoir s'identifier (l'identification est expliquée dans la section [Identification](#Identification)). 
 
-%produit
+![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/product.jpeg?raw=true)
 
 Une fois sur cette page, il est possible de trier ou d'ordonner les produits à l'aide de différents outils. Il est ainsi possible de:
 1. Changer le nombre de produits à afficher sur la page.
@@ -18,9 +18,11 @@ Une fois sur cette page, il est possible de trier ou d'ordonner les produits à 
 3. Faire une recherche sur tous les éléments de la table.
 4. Faire une recherche avancée (voir [Recherche avancée](#rechercheA)).
 
-%produitrecherche
+![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/recherche.jpeg?raw=true)
 
-Chaque produit de la liste dispose d'un bouton d'information. Si le numéro de CAS du produit est répertorié dans PubChem les informations sur la formule chimique, le poids moléculaire, les sécurités liés au produit et le lien vers la page PubChem du produit sont fournis (voir exemple ci-dessous). 
+Chaque produit de la liste dispose d'un bouton d'information. Si le numéro de CAS du produit est répertorié dans PubChem les informations sur la formule chimique, le poids moléculaire, les sécurités liés au produit et le lien vers la page PubChem du produit sont fournis (voir exemple ci-dessous).
+
+![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/info.png?raw=true) 
 
 ## <a id="rechercheA" />Recherche avancée
 
@@ -35,6 +37,8 @@ Chaque filtre dispose de 4 outils permettant d'affiner sa recherche dans celui-c
 3. Tri par nom.
 4. Tri par nombre d'occurrences.
 
+![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/advanced.jpeg?raw=true)
+
 ## Ajouter un produit
 **_NOTE_** Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalité (l'identification est expliquée dans la section [Identification](#Identification))
 
@@ -46,6 +50,8 @@ Celui-ci demande:
 * La concentration du produit.
 * Le nombre de produits ayant ces caractéristiques à rajouter.
 * L'emplacement du produit.
+
+![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/addprod.jpeg?raw=true)
 
 Si un numéro de CAS connu est sélectionné ou complété manuellement le nom correspondant à celui-ci dans la base de donnée (ou sur PuChem s’il n'existe pas dans la base de donnée) sera automatiquement sélectionné afin de compléter le nom du produit dans le formulaire.
 Si une incompatibilité entre le produit chimique devant être créé et un produit se trouvant à l'emplacement sélectionné est détecté le programme le signalera à l'aide d'une popup (visible à la Figure ci-dessous). Celle-ci permettra de valider la création malgré le conflit ou de retourner sur le formulaire afin d'y modifier les informations.
@@ -75,6 +81,7 @@ Un historique des actions réalisées sur les produits est disponible sur la pag
 1. Changer le nombre de produits à afficher sur la page.
 2. D'ordonnancer selon une colonne en appuyant sur le nom des colonnes. Il est également possible de sélectionner plusieurs colonnes pour un ordonnancement en appuyant sur la touche SHIFT tout en sélectionnant les noms des colonnes.
 3. De faire une recherche dans l'historique selon le filtre sélectionné.
+![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/historique.jpeg?raw=true)
 
 L'historique reprend chaque action réalisée avec le produit affecté avec son identifiant, l'utilisateur ayant réalisé l'action et la date à laquelle celle-ci a été effectuée. L'identifiant du produit consultable dans la [table reprenant l'ensemble des produits](#product), correspond à l'identifiant donné à celui-ci par l'application.
 
