@@ -1,10 +1,10 @@
 ![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/header.png?raw=true)
 
-Depuis la barre de navigation, visible ci-dessus, il est possible d'attenteindre les pages de l'application:
+Depuis la barre de navigation, visible ci-dessus, il est possible d'atteindre les pages de l'application:
 * [La page des produits](#product)
 * [L'historique](#Historique)
 * [L'administration des utilisateurs](#admin)
-* [La page de sélection de l'utilisateur](#selectuser) (une fois un utilisateur sélectionné le lien connexionb se transforme en lien de déconnexion).
+* [La page de sélection de l'utilisateur](#selectuser) (une fois un utilisateur sélectionné le lien connexion se transforme en lien de déconnexion).
 
 # <a id="product" />Page des produits (Page Accueil)
 
@@ -12,31 +12,31 @@ Une fois que le domaine où se trouve l'application est accédé, la page visibl
 
 %produit
 
-Une fois sur cette page il est possible de trier ou d'ordonner les produits à l'aide de différents outils. Il est ainsi possible de:
-1. Changer le nombre de produit afficher sur la page.
-2. Ordonner selon une colonne en appuyant sur le nom des colonnes. Il est possble de sélectionner plusieurs colonnes pour un ordonnancement en appuyant sur la touche SHIFT tout en sélectionnant les nom des colonnes. 
-3. Faire une recherche sur tout les éléments de la table.
+Une fois sur cette page, il est possible de trier ou d'ordonner les produits à l'aide de différents outils. Il est ainsi possible de:
+1. Changer le nombre de produits à afficher sur la page.
+2. Ordonner selon une colonne en appuyant sur le nom des colonnes. Il est également possible de sélectionner plusieurs colonnes pour un ordonnancement en appuyant sur la touche SHIFT tout en sélectionnant les noms des colonnes. 
+3. Faire une recherche sur tous les éléments de la table.
 4. Faire une recherche avancée (voir [Recherche avancée](#rechercheA)).
 
 %produitrecherche
 
-Chaque produit de la liste dispose d'un bouton d'information. Si le numéro de cas du produit est répertorié dans PubChem les informations sur la formule chimique, le poids moléculaire, les sécurités liés au produit et le lien vers la page PubChem du produit sont fournis (voir exemple ci-dessous). 
+Chaque produit de la liste dispose d'un bouton d'information. Si le numéro de CAS du produit est répertorié dans PubChem les informations sur la formule chimique, le poids moléculaire, les sécurités liés au produit et le lien vers la page PubChem du produit sont fournis (voir exemple ci-dessous). 
 
 ## <a id="rechercheA" />Recherche avancée
 
-Sur la page reprenant les produits il est possible de dérouler un menu permettant de sélectionner différent filtres.
-Tel qu'il est visible dans la Figure ci-dessous, il est alors possible de sélectionner les informations souhaitée. 
+Sur la page reprenant les produits il est possible de dérouler un menu permettant de sélectionner différents filtres.
+Tel qu'il est visible dans la Figure ci-dessous, il est alors possible de sélectionner les informations souhaitées. 
 
-Dés qu'un choix est effectué dans un filtre les autres filtres seront automatiquement affecté afin de n'afficher que les éléments correspodant au choix.
+Dès qu'un choix est effectué dans un filtre les autres filtres seront automatiquement affecté afin de n'afficher que les éléments correspondant au choix.
 
 Chaque filtre dispose de 4 outils permettant d'affiner sa recherche dans celui-ci:
 1. Recherche à l'aide de mot clé.
 2. Réinitialisation du filtre.
 3. Tri par nom.
-4. Tri par nombre d'occurences.
+4. Tri par nombre d'occurrences.
 
 ## Ajouter un produit
-**_NOTE_** Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
+**_NOTE_** Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalité (l'identification est expliquée dans la section [Identification](#Identification))
 
 Pour ajouter un produit il est nécessaire d'appuyer sur le bouton "Ajouter" qui affiche alors un formulaire à remplir comme on peut le voir dans la figure ci-dessous.
 Celui-ci demande:
@@ -44,46 +44,46 @@ Celui-ci demande:
 * Le nom du produit.
 * La masse/le volume du produit.
 * La concentration du produit.
-* Le nombre de produit ayant ces caractéristiques à rajouter.
+* Le nombre de produits ayant ces caractéristiques à rajouter.
 * L'emplacement du produit.
 
-Si un numéro de CAS connu est sélectionné ou complété manuellement le nom correspondant à celui-ci dans la base de donnée (ou sur PuChem si il n'existe pas dans la base de donnée) sera automatiquement sélectionné afin de compléter le nom du produit dans le formulaire.
+Si un numéro de CAS connu est sélectionné ou complété manuellement le nom correspondant à celui-ci dans la base de donnée (ou sur PuChem s’il n'existe pas dans la base de donnée) sera automatiquement sélectionné afin de compléter le nom du produit dans le formulaire.
 Si une incompatibilité entre le produit chimique devant être créé et un produit se trouvant à l'emplacement sélectionné est détecté le programme le signalera à l'aide d'une popup (visible à la Figure ci-dessous). Celle-ci permettra de valider la création malgré le conflit ou de retourner sur le formulaire afin d'y modifier les informations.
 
 ## Ranger/Prendre un produit
 
-> **_NOTE:_** Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
+> **_NOTE:_** Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalité (l'identification est expliquée dans la section [Identification](#Identification))
 
-Chaque produit affiché sur la page des produits dispose d'un bouton permettant de le ranger (s'il est utilisé) ou de le prendre (s'il est libre).
-Pour prendre/ranger un produit il suffit simplement d'appuyer sur celui-ci.
+Chaque produit affiché sur la page des produits dispose d'un bouton permettant de le ranger (s'il est utilisé) ou de le prendre (s'il est dans le stock).
+Pour prendre/ranger un produit, il suffit d'appuyer sur celui-ci.
 
 ## Supprimer un/des produit(s)
 
 > **_NOTE:_** Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
 
-Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox correspondant. Si le boutton supprimer est activer, les produits sélectionnés seront alors tous supprimés de la table. 
+Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox correspondantes. Si le bouton supprimer est activé, les produits sélectionnés seront alors tous supprimés de la table. 
 
 ## Déplacer un/des produits
 
 > **_NOTE:_** Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
 
-Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox correspondant.%%%TO DO
+Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox correspondantes.%%%TO DO
 
 # <a id="Historique" /> Historique
 
-Un historique des actions réalisées sur les produits est disponible sur la page "Historique". Celle-ci dispose d'un ensemble d'outil facilitant la rechercher d'infromations dans l'historique. Il est ainsi possible de :
-1. Changer le nombre de produit afficher sur la page.
-2. D'ordonnancer selon une colonne en appuyant sur le nom des colonnes. Il est possble de sélectionner plusieurs colonnes pour un ordonnancement en appuyant sur la touche SHIFT tout en sélectionnant les nom des colonnes.
+Un historique des actions réalisées sur les produits est disponible sur la page "Historique". Celle-ci dispose d'un ensemble d'outil facilitant la rechercher d'informations dans l'historique. Il est ainsi possible de :
+1. Changer le nombre de produits à afficher sur la page.
+2. D'ordonnancer selon une colonne en appuyant sur le nom des colonnes. Il est également possible de sélectionner plusieurs colonnes pour un ordonnancement en appuyant sur la touche SHIFT tout en sélectionnant les noms des colonnes.
 3. De faire une recherche dans l'historique selon le filtre sélectionné.
 
-L'historique reprend chaque action réalisée avec le produit affecté avec son identifiant, l'utilisateur ayant réalisé l'action et la date à l'aquelle celle-ci a été effectuée. L'identifiant du produit consultable dans la [table reprenant l'ensemble des produits](#product), correspond à l'identifiant donné à celui-ci par l'application.
+L'historique reprend chaque action réalisée avec le produit affecté avec son identifiant, l'utilisateur ayant réalisé l'action et la date à laquelle celle-ci a été effectuée. L'identifiant du produit consultable dans la [table reprenant l'ensemble des produits](#product), correspond à l'identifiant donné à celui-ci par l'application.
 
 
 # <a id="Identification" />Identification
 
-Il existe deux système d'autentification:
-* **La connexion simple:** qui permet de s'autentifieren tant qu'utilisateur et de pouvoir exécuter des actions sur les produits (créer/supprimer/déplacer/prendre/ranger un produit).
-* **La connexion administrateur:** qui permet d'accéder à la page de gestion des utilisateurs afin de modifier les informations (et le mot de passe) de ceux-ci ou de crééer de nouveaux utilisateurs.
+Il existe deux systèmes d'authentification:
+* **La connexion simple:** qui permet de s'authentifier en tant qu'utilisateur et de pouvoir exécuter des actions sur les produits (créer/supprimer/déplacer/prendre/ranger un produit).
+* **La connexion administrateur:** qui permet d'accéder à la page de gestion des utilisateurs afin de modifier les informations (et le mot de passe) de ceux-ci ou de créer de nouveaux utilisateurs.
 
 ## <a id="selectuser" />Connexion simple
 
@@ -93,7 +93,7 @@ Sur la page de sélection d'un profil (voir Figure ci-dessous), l'ensemble des u
 
 ## Connexion administrateur
 
-Sur la page de connexion administrateur (voir Figure ci-dessous), si le matricule et le mot de passe d'un compte ayant les droit d'administrateur sont rentrés, la page [d'aministration des utilisateurs](#admin) sera affichée. 
+Sur la page de connexion administrateur (voir Figure ci-dessous), si le matricule et le mot de passe d'un compte ayant les droits d'administrateur sont rentrés, la page [d'aministration des utilisateurs](#admin) sera affichée. 
 
 ![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/connexionAdmin.jpeg?raw=true)
 
@@ -110,15 +110,15 @@ Cependant Ceux-ci peuvent être modifiés par la suite depuis la page [d'aminist
 
 # <a id="admin" />Administration des utilisateurs
 
-La page d'aministration des utilisateur visible à la Figure ci-dessous, répertorie tout les utilisateurs enregistré dans la base de données. Il est possible d'ordonner la table selon une colonne en appuyant sur le nom des colonnes. Il est possble de sélectionner plusieurs colonnes pour un ordonnancement en appuyant sur la touche SHIFT tout en sélectionnant les nom des colonnes.
+La page d'administration des utilisateurs visible à la Figure ci-dessous, répertorie tous les utilisateurs enregistrés dans la base de données. Il est possible d'ordonner la table selon une colonne en appuyant sur le nom des colonnes. Il est également possible de sélectionner plusieurs colonnes pour un ordonnancement en appuyant sur la touche SHIFT tout en sélectionnant les noms des colonnes.
 
 ![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/user.jpeg?raw=true)
 
 ## Ajout d'un utilisateur
 
-Il est possible de d'ajouter un utlisateur en appuyant sur le bouton ajouter. Le formulaire (ci-dessous) permettant de rajouter un utilisateur apparaitera.
+Il est possible d'ajouter un utilisateur en appuyant sur le bouton ajouter. Le formulaire (ci-dessous) permettant d'ajouter un utilisateur apparaîtra.
 Celui-ci se compose des champs suivant:
-1. Le nom de à l'utilisateur
+1. Le nom de l'utilisateur
 2. Le prénom de l'utilisateur
 3. Le matricule de l'utilisateur
 4. Le mot de passe de l'utilisateur. Celui-ci pourra être utilisé par l'utilisateur pour se connecter à la page [d'aministration des utilisateurs](#admin) s'il a le rôle d'administrateur. Le mot de passe peut être modifié par la suite.
@@ -128,8 +128,8 @@ Celui-ci se compose des champs suivant:
 
 ## Modification d'un utilisateur
 
-Les informations d'un utilisateur peuvent être modifé à l'aide du bouton correspodant dans la page [d'aministration des utilisateurs](#admin). Un fois le bouton cliqué, un formulaire apparaîtt, celui-ci se compose des champs suivant:
-1. Le nom de à l'utilisateur
+Les informations d'un utilisateur peuvent être modifiées à l'aide du bouton correspondant dans la page [d'aministration des utilisateurs](#admin). Une fois le bouton cliqué, un formulaire apparaît. Celui-ci se compose des champs suivants:
+1. Le nom de l'utilisateur
 2. Le prénom de l'utilisateur
 3. Le matricule de l'utilisateur
 4. Le mot de passe de l'utilisateur. Si ce champ n'est pas rempli le mot de passe ne sera pas modifié.
@@ -137,10 +137,10 @@ Les informations d'un utilisateur peuvent être modifé à l'aide du bouton corr
 
 ![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/updateUser.jpeg?raw=true)
 
-Les compte "administrateur" ne peuvent être modfiés que par le "Super administrateur".
+Les comptes "administrateur" ne peuvent être modifiés que par le "Super administrateur".
 
 ## Suppression d'un utilisateur
 
-Après la selection du/des utilisateurs à supprimer dans la table grâce au checkbox, les utilisateurs sélectionné peuvent être supprimé en cliquant sur le boutton de suppression.
+Après la sélection du/des utilisateurs à supprimer dans la table grâce aux checkbox, les utilisateurs sélectionnés peuvent être supprimé en cliquant sur le bouton de suppression.
 
 ![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/deleteuser.jpeg?raw=true)
