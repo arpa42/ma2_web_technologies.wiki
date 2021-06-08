@@ -1,9 +1,9 @@
 ### Docker
-L'installation avec Docker est vivement conseillée. Cette section explique l'installation des composants nécessaire, ainsi que l'exécution du projet pour Windows et Ubuntu. Pour plus d'informations sur l'installation des outils Docker, consultez le manuel d'installation de [Docker](https://docs.docker.com/engine/install/) et de [Docker Compose](https://docs.docker.com/compose/install/#install-compose).
+L'installation avec Docker est vivement conseillée. Cette section explique l'installation des composants nécessaires, ainsi que l'exécution du projet pour Windows et Ubuntu. Pour plus d'informations sur l'installation des outils Docker, consultez le manuel d'installation de [Docker](https://docs.docker.com/engine/install/) et de [Docker Compose](https://docs.docker.com/compose/install/#install-compose).
 
 #### Ubuntu
 ##### 1. Installation de Docker
-- Suppression des anciennes versions de Docker:
+- Suppressions des anciennes versions de Docker:
 ```
 sudo apt-get remove docker docker-engine docker.io containerd runc
 ```
@@ -25,7 +25,7 @@ sudo apt-get install \
 ```
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
 ```
-- Configuration du dêpôt **stable**. 
+- Configuration du dépôt **stable**. 
 
 Remplacez `<ARCH>` par votre architecture (`arm64` ou `armhf` ou `amd64`). Utilisez la commande
 `uname -m` pour la connaître.
