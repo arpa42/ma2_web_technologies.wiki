@@ -1,3 +1,11 @@
+![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/header.png?raw=true)
+
+Depuis la barre de navigation, visible ci-dessus, il est possible d'attenteindre les pages de l'application:
+* [La page des produits](#product)
+* [L'historique](#Historique)
+* [L'administration des utilisateurs](#admin)
+* [La page de sélection de l'utilisateur](#selectuser) (une fois un utilisateur sélectionné le lien connexionb se transforme en lien de déconnexion).
+
 # <a id="product" />Page des produits (Page Accueil)
 
 Une fois que le domaine où se trouve l'application est accédé, la page visible à la Figure ci-dessous apparaît. Cette page contient une table reprenant tous les produits disponibles ou en cours d'utilisation et peut être consultée sans devoir s'identifier (l'identification est expliquée dans la section [Identification](#Identification)). 
@@ -61,7 +69,7 @@ Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox
 
 Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox correspondant.%%%TO DO
 
-# Historique
+# <a id="Historique" /> Historique
 
 Un historique des actions réalisées sur les produits est disponible sur la page "Historique". Celle-ci dispose d'un ensemble d'outil facilitant la rechercher d'infromations dans l'historique. Il est ainsi possible de :
 1. Changer le nombre de produit afficher sur la page.
@@ -77,13 +85,18 @@ Il existe deux système d'autentification:
 * La connexion simple qui permet de s'autentifieren tant qu'utilisateur et de pouvoir exécuter des actions sur les produits (créer/supprimer/déplacer/prendre/ranger un produit).
 * La connexion administrateur qui permet d'accéder à la page de gestion des utilisateurs afin de modifier les informations (et le mot de passe) de ceux-ci ou de crééer de nouveaux utilisateurs.
 
-## Connexion simple
+## <a id="selectuser" />Connexion simple
 
 Sur la page de sélection d'un profil (voir Figure ci-dessous), l'ensemble des utilisateurs répertoriés dans la base de donnée apparaît. Il est alors possible de se connecter avec un utilisateur en sélectionnant un de ceux-ci. Une redirection vers la [page reprenant l'ensemble des produits](#product) sera effectué une fois connecté. Pour se déconnecter il faut appuyer sur le bouton "Déconnexion".
+
+![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/userSelect.jpeg?raw=true)
 
 ## Connexion administrateur
 
 Sur la page de connexion administrateur (voir Figure ci-dessous), si le matricule et le mot de passe d'un compte ayant les droit d'administrateur sont rentrés, la page [d'aministration des utilisateurs](#admin) sera affichée. 
+
+![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/connexionAdmin.jpeg?raw=true)
+
 Il est aussi possible de se connecter avec les droits de super administrateur afin d'avoir plus de droit au niveau des modifications.
 Les paramètres pour la connexion à ce compte sont définis à la création de la base de donnée:
 
@@ -97,7 +110,9 @@ Cependant Ceux-ci peuvent être modifiés par la suite depuis la page [d'aminist
 
 # <a id="admin" />Administration des utilisateurs
 
-La page d'aministration des utilisateur visible à la Figure ci-dessous, répertorie tout les utilisateurs enregistré dans la base de données.
+La page d'aministration des utilisateur visible à la Figure ci-dessous, répertorie tout les utilisateurs enregistré dans la base de données. Il est possible d'ordonner la table selon une colonne en appuyant sur le nom des colonnes. Il est possble de sélectionner plusieurs colonnes pour un ordonnancement en appuyant sur la touche SHIFT tout en sélectionnant les nom des colonnes.
+
+![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/user.jpeg?raw=true)
 
 ## Ajout d'un utilisateur
 
@@ -108,7 +123,7 @@ Celui-ci se compose des champs suivant:
 3. Le matricule de l'utilisateur
 4. Le mot de passe de l'utilisateur. Celui-ci pourra être utilisé par l'utilisateur pour se connecter à la page [d'aministration des utilisateurs](#admin) s'il a le rôle d'administrateur. Le mot de passe peut être modifié par la suite.
 
-![Formulaire d'ajout d'utilisateur](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/ajoutUser.jpeg?raw=true)
+![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/ajoutUser.jpeg?raw=true)
  
 
 ## Modification d'un utilisateur
@@ -120,8 +135,12 @@ Les informations d'un utilisateur peuvent être modifé à l'aide du bouton corr
 4. Le mot de passe de l'utilisateur. Si ce champ n'est pas rempli le mot de passe ne sera pas modifié.
 5. Le rôle de l'utilisateur. Celui-ci ne peut être modifié que par le "Super administrateur".
 
+![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/updateUser.jpeg?raw=true)
+
 Les compte "administrateur" ne peuvent être modfiés que par le "Super administrateur".
 
 ## Suppression d'un utilisateur
 
 Après la selection du/des utilisateurs à supprimer dans la table grâce au checkbox, les utilisateurs sélectionné peuvent être supprimé en cliquant sur le boutton de suppression.
+
+![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/deleteuser.jpeg?raw=true)
