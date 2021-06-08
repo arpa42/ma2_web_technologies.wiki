@@ -73,7 +73,10 @@ Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox
 
 > **_NOTE:_** Il est nécessaire d'être identifié afin d'accéder à cette fonctionnalitée (l'identification est expliquée dans la section [Identification](#Identification))
 
-Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox correspondantes.%%%TO DO
+Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox correspondantes. Un formulaire permettant dde choisir le nouvel emplacement des produits apparaîtra après avoir cliquer sur le bouton déplacer.
+
+
+![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/moveproduct.png?raw=true)
 
 # <a id="Historique" /> Historique
 
