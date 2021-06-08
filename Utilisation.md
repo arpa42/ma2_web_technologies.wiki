@@ -108,7 +108,7 @@ Celui-ci se compose des champs suivant:
 3. Le matricule de l'utilisateur
 4. Le mot de passe de l'utilisateur. Celui-ci pourra être utilisé par l'utilisateur pour se connecter à la page [d'aministration des utilisateurs](#admin) s'il a le rôle d'administrateur. Le mot de passe peut être modifié par la suite.
 
-![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/ajoutUser.jpeg?raw=true)
+![Formulaire d'ajout d'utilisateur](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/ajoutUser.jpeg?raw=true)
  
 
 ## Modification d'un utilisateur
