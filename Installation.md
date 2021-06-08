@@ -72,11 +72,23 @@ sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
 - Déconnectez-vous
 ##### 3. Exécution du projet
 
+Il est vivement conseillé, pour des raisons de sécurité, de modifier les valeurs des variables suivantes dans le fichier `umons-lims2/.env`:
+```
+#name of the database
+DB_NAME=umons_lims
+#database root password 
+DB_ROOT=f5dU7a8UjkgUc0dUd
+#database username
+DB_USER=uumons_lims
+#database user password
+DB_PASSWORD=u_litpas21
+```
+
 Téléchargements de tous les composants du projet et démarrage des différents services.
 ```
 cd your_path/ma2_web_technologies/install
 
-docker-compose up
+docker-compose --env-file ../umons-lims2/.env up
 ```
 Prenez une petite pause :coffee: l'installation met un peu de temps.
 
@@ -91,7 +103,7 @@ Pour arrêter les serveurs: ctrl+c
 ##### Commandes utiles
 - Démarrer les services en mode détaché. C'est à dire que les logs n'apparaissent pas dans le terminal et vous pouvez le fermer une fois les services démarrés.
 ```
-docker-compose -d up
+docker-compose -d --env-file ../umons-lims2/.env up
 ```
 - Stopper les services
 ```
