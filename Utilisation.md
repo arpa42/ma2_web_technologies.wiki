@@ -29,7 +29,7 @@ Chaque produit de la liste dispose d'un bouton d'information. Si le numéro de C
 Sur la page reprenant les produits il est possible de dérouler un menu permettant de sélectionner différents filtres.
 Tel qu'il est visible dans la Figure ci-dessous, il est alors possible de sélectionner les informations souhaitées. 
 
-Dès qu'un choix est effectué dans un filtre les autres filtres seront automatiquement affecté afin de n'afficher que les éléments correspondant au choix.
+Dès qu'un choix est effectué dans un filtre les autres filtres seront automatiquement affectés afin de n'afficher que les éléments correspondant au choix.
 
 Chaque filtre dispose de 4 outils permettant d'affiner sa recherche dans celui-ci:
 1. Recherche à l'aide de mot clé.
@@ -53,7 +53,7 @@ Celui-ci demande:
 
 ![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/addprod.jpeg?raw=true)
 
-Si un numéro de CAS connu est sélectionné ou complété manuellement le nom correspondant à celui-ci dans la base de donnée (ou sur PuChem s’il n'existe pas dans la base de donnée) sera automatiquement sélectionné afin de compléter le nom du produit dans le formulaire.
+Si un numéro de CAS connu est sélectionné ou complété manuellement le nom correspondant à celui-ci dans la base de données (ou sur PuChem s’il n'existe pas dans la base de donnée) sera automatiquement sélectionné afin de compléter le nom du produit dans le formulaire.
 Si une incompatibilité entre le produit chimique devant être créé et un produit se trouvant à l'emplacement sélectionné est détecté le programme le signalera à l'aide d'une popup (visible à la Figure ci-dessous). Celle-ci permettra de valider la création malgré le conflit ou de retourner sur le formulaire afin d'y modifier les informations.
 
 ## Ranger/Prendre un produit
@@ -77,7 +77,7 @@ Il est possible de sélectionner un ou plusieurs produits à l'aide des checkbox
 
 # <a id="Historique" /> Historique
 
-Un historique des actions réalisées sur les produits est disponible sur la page "Historique". Celle-ci dispose d'un ensemble d'outil facilitant la rechercher d'informations dans l'historique. Il est ainsi possible de :
+Un historique des actions réalisées sur les produits est disponible sur la page "Historique". Celle-ci dispose d'un ensemble d'outils facilitant la rechercher d'informations dans l'historique. Il est ainsi possible de :
 1. Changer le nombre de produits à afficher sur la page.
 2. D'ordonnancer selon une colonne en appuyant sur le nom des colonnes. Il est également possible de sélectionner plusieurs colonnes pour un ordonnancement en appuyant sur la touche SHIFT tout en sélectionnant les noms des colonnes.
 3. De faire une recherche dans l'historique selon le filtre sélectionné.
@@ -94,7 +94,7 @@ Il existe deux systèmes d'authentification:
 
 ## <a id="selectuser" />Connexion simple
 
-Sur la page de sélection d'un profil (voir Figure ci-dessous), l'ensemble des utilisateurs répertoriés dans la base de donnée apparaît. Il est alors possible de se connecter avec un utilisateur en sélectionnant un de ceux-ci. Une redirection vers la [page reprenant l'ensemble des produits](#product) sera effectué une fois connecté. Pour se déconnecter il faut appuyer sur le bouton "Déconnexion".
+Sur la page de sélection d'un profil (voir Figure ci-dessous), l'ensemble des utilisateurs répertoriés dans la base de données apparaît. Il est alors possible de se connecter avec un utilisateur en sélectionnant un de ceux-ci. Une redirection vers la [page reprenant l'ensemble des produits](#product) sera effectuée une fois connecté. Pour se déconnecter il faut appuyer sur le bouton "Déconnexion".
 
 ![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/userSelect.jpeg?raw=true)
 
@@ -104,15 +104,15 @@ Sur la page de connexion administrateur (voir Figure ci-dessous), si le matricul
 
 ![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/connexionAdmin.jpeg?raw=true)
 
-Il est aussi possible de se connecter avec les droits de super administrateur afin d'avoir plus de droit au niveau des modifications.
-Les paramètres pour la connexion à ce compte sont définis à la création de la base de donnée:
+Il est aussi possible de se connecter avec les droits de super administrateur afin d'avoir plus de droits au niveau des modifications.
+Les paramètres pour la connexion à ce compte sont définis à la création de la base de données:
 
 
 >"matricule":ULIMS_SUPERUSER 
 >
 >"mot de passe":UmonsLIMS 
 
-Cependant Ceux-ci peuvent être modifiés par la suite depuis la page [d'aministration des utilisateurs](#admin).
+Cependant ceux-ci peuvent être modifiés par la suite depuis la page [d'aministration des utilisateurs](#admin).
 
 
 # <a id="admin" />Administration des utilisateurs
@@ -148,6 +148,6 @@ Les comptes "administrateur" ne peuvent être modifiés que par le "Super admini
 
 ## Suppression d'un utilisateur
 
-Après la sélection du/des utilisateurs à supprimer dans la table grâce aux checkbox, les utilisateurs sélectionnés peuvent être supprimé en cliquant sur le bouton de suppression.
+Après la sélection du/des utilisateurs à supprimer dans la table grâce aux checkbox, les utilisateurs sélectionnés peuvent être supprimés en cliquant sur le bouton de suppression.
 
 ![](https://github.com/ArnaudPalgen/ma2_web_technologies/blob/develop/Docs/image/deleteuser.jpeg?raw=true)
