@@ -65,7 +65,7 @@ sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-
 ```
 sudo chmod +x /usr/local/bin/docker-compose
 ```
-- Creation du lien symbolique pour rendre la commande disponible
+- Création du lien symbolique pour rendre la commande disponible
 ```
 sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
 ```
@@ -84,9 +84,9 @@ Une fois que la ligne
 ```
 nginx_1  | [INFO  wait] docker-compose-wait - Everything's fine, the application can now start!
 ```
-apparait, vous pouvez vous connecter à l'adresse `localhost:82` dans votre navigateur préféré ! :smiley:
+apparaît, vous pouvez vous connecter à l'adresse `localhost:82` dans votre navigateur préféré ! :smiley:
 
-Pour arrêter les serveur: ctrl+c
+Pour arrêter les serveurs: ctrl+c
 
 ##### Commandes utiles
 - Démarrer les services en mode détaché. C'est à dire que les logs n'apparaissent pas dans le terminal et vous pouvez le fermer une fois les services démarrés.
