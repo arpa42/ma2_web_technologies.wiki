@@ -79,7 +79,7 @@ sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
 
 - Placez vous dans le répertoire `ma2_web_technologies`
 
-- Il est vivement conseillé, pour des raisons de sécurité, de modifier les valeurs des variables suivantes dans le fichier `umons-lims2/.env`:
+- Il est vivement conseillé, pour des raisons de sécurité, de modifier les valeurs des variables suivantes dans le fichier `umons-lims2/.env` ET `install/.env`:
 ```
 #name of the database
 DB_NAME=umons_lims
