@@ -91,13 +91,15 @@ DB_USER=uumons_lims
 DB_PASSWORD=u_litpas21
 ```
 
-- Téléchargements de tous les composants du projet et démarrage des différents services.
+- Téléchargements de tous les composants du projet et démarrage des différents services dans le dossier `install`.
 ```
 cd /install
 
 docker-compose --env-file ../umons-lims2/.env up
 ```
 Prenez une petite pause :coffee: l'installation met un peu de temps.
+
+Comme expliqué dans l'issue #6 il est nécessaire de relancer l'installation, une fois celle-ci bloquée durant l'installation de php.
 
 Une fois que la ligne
 ```
